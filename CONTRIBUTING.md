@@ -4,32 +4,13 @@ Thank you for your interest in contributing to Flutter Demon! We welcome contrib
 
 ## License and Copyright
 
-Flutter Demon is licensed under the [Business Source License 1.1 (BSL-1.1)](LICENSE), which converts to AGPL-3.0 after four years from each release.
+Flutter Demon is licensed under the [MIT License](LICENSE).
 
-### Important Information for Contributors
+By contributing to this project, you agree that your contributions will be licensed under the same MIT License. You retain copyright to your contributions.
 
-By contributing to this project, you agree that:
+### Maintenance Status
 
-1. **Your contributions will be licensed under BSL-1.1** - All contributions become part of the Flutter Demon codebase under the same BSL-1.1 license.
-
-2. **Copyright retention** - You retain copyright to your contributions, but grant the project maintainers a perpetual, worldwide, non-exclusive, royalty-free license to use, modify, and distribute your contributions.
-
-3. **Contributor License Agreement (CLA)** - For significant contributions, you may be asked to sign a CLA. This protects both you and the project.
-
-4. **Commercial use** - Your contributions may be used in both the open-source version and any commercial offerings (e.g., pro features).
-
-5. **Future license changes** - When the license converts to AGPL-3.0 after 4 years, your contributions will also be under AGPL-3.0.
-
-### What This Means
-
-- ✅ You can contribute freely
-- ✅ Your work will be credited
-- ✅ You retain copyright to your contributions
-- ✅ Your code remains open source (BSL → AGPL)
-- ⚠️ The maintainer can use your contributions in commercial pro features
-- ⚠️ You grant perpetual rights to use your code
-
-If you have concerns about these terms, please open an issue to discuss before contributing.
+Flutter Demon is no longer actively maintained; our focus has moved entirely to [frust](https://github.com/frust-rs/frust). Pull requests are still welcome and will be reviewed, but new features and fixes are unlikely to come from the maintainers.
 
 ## How to Contribute
 
@@ -278,7 +259,7 @@ Contributors will be:
 - [KEYBINDINGS.md](docs/KEYBINDINGS.md) - Keyboard controls
 - [CONFIGURATION.md](docs/CONFIGURATION.md) - Configuration guide
 - [CLAUDE.md](CLAUDE.md) - Development workflow
-- [LICENSE](LICENSE) - BSL-1.1 license terms
+- [LICENSE](LICENSE) - MIT license terms
 
 ---
 

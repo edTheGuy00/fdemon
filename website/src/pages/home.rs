@@ -64,7 +64,7 @@ pub fn Home() -> impl IntoView {
                         />
                         <img
                             alt="License"
-                            src="https://img.shields.io/badge/license-BSL%201.1-white?style=flat&labelColor=1d1d1d"
+                            src="https://img.shields.io/badge/license-MIT-white?style=flat&labelColor=1d1d1d"
                             class="h-6"
                         />
                     </div>

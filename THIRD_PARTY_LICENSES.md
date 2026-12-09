@@ -4,7 +4,7 @@ Flutter Demon depends on numerous open-source libraries. This document provides 
 
 ## License Compatibility
 
-All dependencies use licenses that are compatible with Flutter Demon's Business Source License 1.1 (converting to AGPL-3.0 after 4 years). These are permissive licenses that allow commercial and non-commercial use.
+All dependencies use licenses that are compatible with Flutter Demon's MIT License. These are permissive licenses that allow commercial and non-commercial use.
 
 ## License Summary
 
