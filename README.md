@@ -12,7 +12,7 @@
     <a href="https://github.com/edTheGuy00/fdemon/actions">
         <img src="https://img.shields.io/github/actions/workflow/status/edTheGuy00/fdemon/e2e.yml?style=flat&labelColor=1d1d1d&color=white&logo=GitHub%20Actions&logoColor=white" alt="E2E Tests"></a>
     <a href="https://github.com/edTheGuy00/fdemon/blob/main/LICENSE">
-        <img src="https://img.shields.io/badge/license-BSL%201.1-white?style=flat&labelColor=1d1d1d" alt="License"></a>
+        <img src="https://img.shields.io/badge/license-MIT-white?style=flat&labelColor=1d1d1d" alt="License"></a>
     <br>
     <br>
     <a href="https://fdemon.dev">Website</a> &middot;
@@ -22,6 +22,9 @@
 </p>
 
 ---
+
+> [!NOTE]
+> **Flutter Demon is no longer actively maintained.** Our focus has moved entirely to [frust](https://github.com/frust-rs/frust). Pull requests are still welcome and will be reviewed.
 
 **Flutter Demon** (`fdemon`) is a high-performance terminal UI for Flutter development. Run apps, view logs in real-time, hot reload on file changes, and manage multiple device sessions — all from your terminal.
 
@@ -205,7 +208,7 @@ cargo build && cargo test && cargo clippy
 
 ## License
 
-[Business Source License 1.1](LICENSE) — free for all use except providing a commercial hosted Flutter development service. Converts to AGPL-3.0 after four years.
+[MIT](LICENSE)
 
 ---
 
